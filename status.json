@@ -1,7 +1,7 @@
 {
   "versions": {
     "1.0.0.0": {
-      "isAvailable": true,
+      "isAvailable": false,
       "message": "",
       "messages": {
         "fr-FR": "",
